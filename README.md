@@ -6,11 +6,11 @@ Software Engineer experienced in building **end-to-end web applications**, combi
 
 ## 💻 What I do
 
-* Build **frontend applications** using **Angular** and **TypeScript**
+* Build **frontend applications** using **JavaScript** and **TypeScript**
 * Develop **backend services** with **Java** and **Spring Boot**
 * Design and connect **REST APIs** and **PostgreSQL** databases
 * Apply **UX/UI principles** to create clear and user-friendly interfaces
-* Work closely with stakeholders to understand requirements and translate them into working solutions
+* Work closely with stakeholders and executives to understand requirements and translate business needs into working solutions
 
 ---
 
@@ -18,8 +18,9 @@ Software Engineer experienced in building **end-to-end web applications**, combi
 
 **Frontend**
 
-* Angular
+* JavaScript
 * TypeScript
+* React, Angular
 * HTML, CSS
 
 **Backend**
@@ -31,23 +32,42 @@ Software Engineer experienced in building **end-to-end web applications**, combi
 **Database**
 
 * PostgreSQL
+* Firebase (NoSQL)
 
 **Tools & Others**
 
-* Git & GitHub
+* Git & GitHub (GitFlow)
+* Jira & Confluence
+* Postman
 * Figma
-* Looker Studio
+* Google Cloud Platform (GCP)
+  * BigQuery
+  * Looker Studio
+  * Cloud Run
+  * AppSheet
 
 ---
 
 ## 🧠 Background
 
 * Software Engineer with professional experience working on **business and data-driven projects**
-* University professor teaching **Programming Languages** and **Data Structures**
+* University professor teaching **Bachelor’s Degree in Computer Science**
 * Experience collaborating with multidisciplinary teams (engineering, operations, data)
 * Strong focus on code clarity, usability and maintainability
 
----
+------
+
+## 👩‍🏫 Teaching & Academic Work
+
+I am a **university professor** teaching *Bachelor’s Degree in Computer Science*, with a strong focus on practical learning and real-world problem solving, bridging academic concepts with industry practices.
+
+My classes emphasize:
+- Clean code and good programming practices
+- Git & GitHub workflows (branches, commits, pull requests)
+- Data structures implementation using **Java**
+- Algorithmic thinking and hands-on exercises
+
+👩‍🏫 Teaching profile: [https://github.com/Flor-Arenas-Cortes](https://github.com/Flor-Arenas-Cortes)
 
 ## 🚀 Projects
 
